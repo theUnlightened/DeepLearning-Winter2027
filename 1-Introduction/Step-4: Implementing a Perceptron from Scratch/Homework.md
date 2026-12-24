@@ -72,7 +72,7 @@ Prove that XOR is not linearly separable.
 - Derive a contradiction.
 - Explain the geometric meaning of the result.
 
-## Q4 | Decision Boundaries
+## Q4 | Decision Boundaries(Optional)
 
 Use Matplotlib to visualize the following logic gates.
 
