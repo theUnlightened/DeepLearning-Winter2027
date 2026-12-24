@@ -15,3 +15,6 @@ https://www.youtube.com/watch?v=4MwcHkV0BN4
 Check out the lecture notes and videos:
 
 https://www.youtube.com/watch?v=0TdAmZUMj2k
+
+And more detail:
+https://www.youtube.com/watch?v=5_qrxVq1kvc&t=1693s
